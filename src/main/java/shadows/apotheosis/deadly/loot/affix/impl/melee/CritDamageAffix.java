@@ -13,7 +13,7 @@ public class CritDamageAffix extends AttributeAffix {
 
 	@Override
 	public boolean canApply(EquipmentType type) {
-		return type == EquipmentType.SWORD;
+		return type == EquipmentType.SWORD || type == EquipmentType.AXE;
 	}
 
 	@Override
