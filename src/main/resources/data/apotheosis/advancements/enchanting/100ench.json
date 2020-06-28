@@ -1,5 +1,5 @@
 {
-	"parent": "apotheosis:enchanting/hellench",
+	"parent": "apotheosis:enchanting/80ench",
 	"conditions": [{
 		"type": "apotheosis:module",
 		"module": "enchantment"
@@ -18,7 +18,7 @@
 	},
 	"criteria": {
 		"enchanted_item": {
-			"trigger": "apotheosis:enchanted_item",
+			"trigger": "minecraft:enchanted_item",
 			"conditions": {
 				"levels": {
 					"min": 100,
