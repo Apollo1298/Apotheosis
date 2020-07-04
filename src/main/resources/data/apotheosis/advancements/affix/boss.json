@@ -1,5 +1,5 @@
 {
-	"parent": "apotheosis:deadly/root",
+	"parent": "apotheosis:affix/random",
 	"conditions": [{
 		"type": "apotheosis:module",
 		"module": "deadly"
@@ -14,21 +14,24 @@
 		"description": {
 			"translate": "advancements.apotheosis.boss.desc"
 		},
-		"frame": "task"
+		"frame": "challenge",
+		"hidden": false,
+		"background": "apotheosis:textures/advancements/bg/apoth.png"
 	},
 	"criteria": {
-		"boss_item": {
+		"sword": {
 			"trigger": "minecraft:inventory_changed",
 			"conditions": {
 				"apoth": {
-					"type": "boss_item"
+					"type": "nbt",
+					"nbt": "{apoth_boss:true}"
 				}
 			}
 		}
 	},
 	"requirements": [
 		[
-			"boss_item"
+			"sword"
 		]
 	]
 }
