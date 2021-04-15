@@ -1,11 +1,13 @@
 {
 	"entity": "minecraft:skeleton",
-	"weight": 5,
+	"weight": 3,
 	"size": {
 		"width": 1,
 		"height": 2
 	},
-	"enchant_chance": 0.55,
+	"enchant_chance": 0.35,
+	"rarity_offset": 400,
+	"enchantment_levels": [40, 30, 60, 30],
 	"effects": [{
 		"effect": "minecraft:fire_resistance",
 		"chance": 1.0
@@ -14,16 +16,16 @@
 			"attribute": "minecraft:generic.max_health",
 			"operation": "MULTIPLY_BASE",
 			"value": {
-				"min": 3,
-				"max": 6
+				"min": 2,
+				"max": 4.5
 			}
 		},
 		{
 			"attribute": "minecraft:generic.movement_speed",
 			"operation": "MULTIPLY_BASE",
 			"value": {
-				"min": 0.05,
-				"max": 0.12
+				"min": 0.08,
+				"max": 0.17
 			}
 		},
 		{
@@ -31,15 +33,15 @@
 			"operation": "MULTIPLY_BASE",
 			"value": {
 				"min": 2,
-				"max": 4.5
+				"max": 4
 			}
 		},
 		{
 			"attribute": "minecraft:generic.knockback_resistance",
 			"operation": "ADDITION",
 			"value": {
-				"min": 0.65,
-				"max": 1
+				"min": 0.35,
+				"max": 0.75
 			}
 		}
 	],
