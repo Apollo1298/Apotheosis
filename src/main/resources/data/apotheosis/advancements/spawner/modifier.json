@@ -1,5 +1,5 @@
 {
-	"parent": "apotheosis:spawner/spawner",
+	"parent": "apotheosis:spawner/root",
 	"conditions": [{
 		"type": "apotheosis:module",
 		"module": "spawner"
