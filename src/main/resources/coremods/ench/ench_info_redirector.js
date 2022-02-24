@@ -57,8 +57,6 @@ function initializeCoreMod() {
 						'vazkii.quark.content.tools.item.AncientTomeItem',
 						'net.minecraft.server.commands.EnchantCommand',
 						'net.minecraft.world.item.EnchantedBookItem',
-						'net.minecraft.world.level.storage.loot.functions.EnchantRandomlyFunction',
-						'net.minecraft.world.entity.npc.VillagerTrades$EnchantBookForEmeralds',
 						'net.minecraft.world.inventory.AnvilMenu'
 					]
 				}
