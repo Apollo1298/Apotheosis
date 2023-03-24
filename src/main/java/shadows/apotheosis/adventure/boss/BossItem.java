@@ -183,8 +183,7 @@ public final class BossItem extends TypeKeyedBase<BossItem> implements ILuckyWei
 				entity.setItemSlot(s, this.modifyBossItem(stack, rand, name, luck, rarity));
 				entity.setCustomName(((MutableComponent) entity.getCustomName()).withStyle(Style.EMPTY.withColor(rarity.color())));
 			} else if (rand.nextFloat() < stats.enchantChance) {
-				List<EnchantmentInstance> ench = EnchantmentHelper.selectEnchantment(rand, stack, Apotheosis.enableEnch ? stats.enchLevels[0] : stats.enchLevels[1], true);
-				EnchantmentHelper.setEnchantments(ench.stream().filter(d -> !d.enchantment.isCurse()).collect(Collectors.toMap(d -> d.enchantment, d -> d.level, Math::max, HashMap::new)), stack);
+				enchantBossItem(rand, stack, Apotheosis.enableEnch ? stats.enchLevels[0] : stats.enchLevels[1], true);
 				entity.setItemSlot(s, stack);
 			}
 		}
@@ -194,18 +193,31 @@ public final class BossItem extends TypeKeyedBase<BossItem> implements ILuckyWei
 		entity.addEffect(new MobEffectInstance(MobEffects.GLOWING, 2400));
 	}
 
+	public void enchantBossItem(RandomSource rand, ItemStack stack, int level, boolean treasure) {
+		List<EnchantmentInstance> ench = EnchantmentHelper.selectEnchantment(rand, stack, level, treasure);
+		var map = ench.stream().filter(d -> !d.enchantment.isCurse()).collect(Collectors.toMap(d -> d.enchantment, d -> d.level, Math::max));
+		map.putAll(EnchantmentHelper.getEnchantments(stack));
+		EnchantmentHelper.setEnchantments(map, stack);
+	}
+
 	public ItemStack modifyBossItem(ItemStack stack, RandomSource rand, String bossName, float luck, LootRarity rarity) {
 		BossStats stats = this.stats.get(rarity);
-		List<EnchantmentInstance> ench = EnchantmentHelper.selectEnchantment(rand, stack, Apotheosis.enableEnch ? stats.enchLevels[2] : stats.enchLevels[3], true);
-		EnchantmentHelper.setEnchantments(ench.stream().filter(d -> !d.enchantment.isCurse()).collect(Collectors.toMap(d -> d.enchantment, d -> d.level, Math::max)), stack);
+		enchantBossItem(rand, stack, Apotheosis.enableEnch ? stats.enchLevels[2] : stats.enchLevels[3], true);
 
 		NameHelper.setItemName(rand, stack);
 		stack = LootController.createLootItem(stack, LootCategory.forItem(stack), rarity, rand);
 
-		String bossOwnerName = String.format(NameHelper.ownershipFormat, bossName) + " ";
+		String bossOwnerName = String.format(NameHelper.ownershipFormat, bossName);
 		Component name = AffixHelper.getName(stack);
 		if (name.getContents() instanceof TranslatableContents tc) {
-			Component copy = Component.translatable(bossOwnerName + tc.getKey(), tc.getArgs()).withStyle(name.getStyle());
+			String oldKey = tc.getKey();
+			String newKey = oldKey.equals("misc.apotheosis.affix_name.two") ? "misc.apotheosis.affix_name.three" : "misc.apotheosis.affix_name.four";
+			Object[] newArgs = new Object[tc.getArgs().length + 1];
+			newArgs[0] = bossOwnerName;
+			for (int i = 1; i < newArgs.length; i++) {
+				newArgs[i] = tc.getArgs()[i - 1];
+			}
+			Component copy = Component.translatable(newKey, newArgs).withStyle(name.getStyle().withItalic(false));
 			AffixHelper.setName(stack, copy);
 		}
 
@@ -243,7 +255,7 @@ public final class BossItem extends TypeKeyedBase<BossItem> implements ILuckyWei
 		if (this.maxRarity != null) {
 			Preconditions.checkArgument(this.minRarity == null || this.maxRarity.isAtLeast(this.minRarity));
 		}
-		LootRarity r = LootRarity.COMMON.max(this.minRarity);
+		LootRarity r = LootRarity.max(LootRarity.COMMON, this.minRarity);
 		while (r != LootRarity.ANCIENT) {
 			Preconditions.checkNotNull(this.stats.get(r));
 			if (r == this.maxRarity) break;
