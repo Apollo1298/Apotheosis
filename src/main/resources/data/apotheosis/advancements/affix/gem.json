@@ -6,7 +6,8 @@
 	}],
 	"display": {
 		"icon": {
-			"item": "apotheosis:gem"
+			"item": "apotheosis:gem",
+			"nbt": "{gem:\"apotheosis:core/guardian\"}"
 		},
 		"title": {
 			"translate": "advancements.apotheosis.gem"

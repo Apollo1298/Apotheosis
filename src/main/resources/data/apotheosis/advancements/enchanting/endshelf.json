@@ -1,5 +1,5 @@
 {
-	"parent": "apotheosis:enchanting/bookshelf",
+	"parent": "apotheosis:enchanting/sculkshelf",
 	"conditions": [{
 		"type": "apotheosis:module",
 		"module": "enchantment"

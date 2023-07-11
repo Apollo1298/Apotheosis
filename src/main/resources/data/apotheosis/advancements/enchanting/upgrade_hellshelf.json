@@ -1,5 +1,5 @@
 {
-	"parent": "apotheosis:enchanting/infuse_hellshelf",
+	"parent": "apotheosis:enchanting/hellshelf",
 	"conditions": [{
 		"type": "apotheosis:module",
 		"module": "enchantment"
@@ -14,7 +14,7 @@
 		"description": {
 			"translate": "advancements.apotheosis.upgrade_hellshelf.desc"
 		},
-		"frame": "goal"
+		"frame": "task"
 	},
 	"criteria": {
 		"blazing": {
