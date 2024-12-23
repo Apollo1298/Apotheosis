@@ -17,11 +17,11 @@
         "announce_to_chat": false,
         "background": "apotheosis:textures/advancements/bg/apoth.png",
         "description": {
-            "translate": "advancements.apotheosis.progression.root.description"
+            "translate": "advancements.apotheosis.progression.root.desc"
         },
         "icon": {
             "count": 1,
-            "id": "minecraft:map"
+            "id": "apotheosis:boss_summoner"
         },
         "show_toast": false,
         "title": {
