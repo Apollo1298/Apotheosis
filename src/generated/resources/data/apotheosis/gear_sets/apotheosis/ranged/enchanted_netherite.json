@@ -1,18 +1,24 @@
 {
+    "neoforge:conditions": [
+        {
+            "type": "neoforge:mod_loaded",
+            "modid": "twilightforest"
+        }
+    ],
     "type": "placebo:gear_set",
     "boots": [
         {
             "stack": {
                 "components": {
-                    "apotheosis:durability_bonus": 0.7,
+                    "apotheosis:durability_bonus": 0.8,
                     "minecraft:enchantments": {
                         "levels": {
-                            "minecraft:protection": 6
+                            "minecraft:protection": 9
                         }
                     }
                 },
                 "count": 1,
-                "id": "minecraft:netherite_boots"
+                "id": "twilightforest:yeti_boots"
             },
             "weight": 10
         }
@@ -21,15 +27,15 @@
         {
             "stack": {
                 "components": {
-                    "apotheosis:durability_bonus": 0.7,
+                    "apotheosis:durability_bonus": 0.8,
                     "minecraft:enchantments": {
                         "levels": {
-                            "minecraft:protection": 6
+                            "minecraft:protection": 9
                         }
                     }
                 },
                 "count": 1,
-                "id": "minecraft:netherite_chestplate"
+                "id": "twilightforest:yeti_chestplate"
             },
             "weight": 10
         }
@@ -38,15 +44,15 @@
         {
             "stack": {
                 "components": {
-                    "apotheosis:durability_bonus": 0.7,
+                    "apotheosis:durability_bonus": 0.8,
                     "minecraft:enchantments": {
                         "levels": {
-                            "minecraft:protection": 6
+                            "minecraft:protection": 9
                         }
                     }
                 },
                 "count": 1,
-                "id": "minecraft:netherite_helmet"
+                "id": "twilightforest:yeti_helmet"
             },
             "weight": 10
         }
@@ -55,15 +61,15 @@
         {
             "stack": {
                 "components": {
-                    "apotheosis:durability_bonus": 0.7,
+                    "apotheosis:durability_bonus": 0.8,
                     "minecraft:enchantments": {
                         "levels": {
-                            "minecraft:protection": 6
+                            "minecraft:protection": 9
                         }
                     }
                 },
                 "count": 1,
-                "id": "minecraft:netherite_leggings"
+                "id": "twilightforest:yeti_leggings"
             },
             "weight": 10
         }
@@ -80,9 +86,9 @@
                     }
                 },
                 "count": 1,
-                "id": "minecraft:bow"
+                "id": "twilightforest:triple_bow"
             },
-            "weight": 10
+            "weight": 2
         },
         {
             "stack": {
@@ -95,14 +101,44 @@
                     }
                 },
                 "count": 1,
-                "id": "minecraft:crossbow"
+                "id": "twilightforest:ender_bow"
             },
-            "weight": 10
+            "weight": 2
+        },
+        {
+            "stack": {
+                "components": {
+                    "apotheosis:durability_bonus": 0.8,
+                    "minecraft:enchantments": {
+                        "levels": {
+                            "minecraft:power": 15
+                        }
+                    }
+                },
+                "count": 1,
+                "id": "twilightforest:seeker_bow"
+            },
+            "weight": 2
+        },
+        {
+            "stack": {
+                "components": {
+                    "apotheosis:durability_bonus": 0.8,
+                    "minecraft:enchantments": {
+                        "levels": {
+                            "minecraft:power": 15
+                        }
+                    }
+                },
+                "count": 1,
+                "id": "twilightforest:ice_bow"
+            },
+            "weight": 2
         }
     ],
     "quality": 5.0,
     "tags": [
-        "apotheosis_ranged"
+        "pinnacle_ranged"
     ],
-    "weight": 100
+    "weight": 35
 }
