@@ -5,7 +5,7 @@
             "bonus_rolls": {
                 "type": "minecraft:uniform",
                 "min": 0.0,
-                "max": 2.0
+                "max": 0.05
             },
             "entries": [
                 {
@@ -185,8 +185,8 @@
         {
             "bonus_rolls": {
                 "type": "minecraft:uniform",
-                "min": 1.0,
-                "max": 3.0
+                "min": 0.0,
+                "max": 0.05
             },
             "entries": [
                 {
