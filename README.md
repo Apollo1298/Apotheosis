@@ -1,13 +1,32 @@
 # Apotheosis [![](http://cf.way2muchnoise.eu/apotheosis.svg)](https://www.curseforge.com/minecraft/mc-mods/apotheosis) [![](http://cf.way2muchnoise.eu/versions/apotheosis.svg)](https://www.curseforge.com/minecraft/mc-mods/apotheosis)
 
-Apotheosis is a mod about adding additional layers of content to vanilla systems.  It doesn't add much in the way of blocks or items, but it adds a significant amount of content.
-It's divided into modules, each separate from another.  Any module can be disabled at will, but all the modules work best when they are all enabled.
+Apotheosis adds adventure content on top of vanilla systems: affixes, gems, world tiers, bosses, and related gear progression.
 
-The following modules are present:
-* Enchanting: Adds a ton of extra enchantments, uncaps the enchanting table, and edits some core mechanics of the game.
-  * Anvil: Anvils can be enchanted, and are also uncapped.
-* Spawner: Mob Spawners can be customized, and they can be changed to any type by acquiring spawn eggs.
-* Deadly: Boss Monsters and Rogue Spawners are present in the world, both with the potential for unique loot.
-* Potion: Recipes for unused vanilla potions, and additional potion effects.
-* Village: Changes to the wandering trader, and a new use for the fletching table.
-* Garden: Infinite height for Cactus, Sugarcane, and Bamboo, as well as a tool for moving animals.
+Enchanting, spawners, and attributes live in sibling mods:
+* [Apothic Attributes](https://github.com/Shadows-of-Fire/Apothic-Attributes)
+* [Apothic Enchanting](https://github.com/Shadows-of-Fire/Apothic-Enchanting)
+* [Apothic Spawners](https://github.com/Shadows-of-Fire/Apothic-Spawners)
+
+See the [CurseForge Page](https://www.curseforge.com/minecraft/mc-mods/apotheosis) for the full description.
+
+## Fork
+
+Unofficial NeoForge 26.2 fork by Apollo1298.
+Original work: Shadows-of-Fire / Stormraven Studios (see LICENSE).
+Upstream: https://github.com/Shadows-of-Fire/Apotheosis
+Branch: `neoforge/26.2`
+
+## Build
+
+```bash
+./gradlew build
+```
+
+## Development
+
+26.2 / Fabric work used Cursor agent assistance.
+
+## License
+
+Code: MIT (upstream copyright retained in LICENSE).
+Assets: see LICENSE_ASSETS (All Rights Reserved).
